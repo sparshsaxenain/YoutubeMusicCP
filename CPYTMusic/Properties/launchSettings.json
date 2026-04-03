@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "CPYTMusic (Package)": {
+      "commandName": "MsixPackage",
+      "doNotLaunchApp": true
+    },
+    "CPYTMusic (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
